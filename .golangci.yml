@@ -1,0 +1,18 @@
+version: "2"
+
+linters:
+  enable:
+    - bodyclose
+    - errorlint
+    - gocritic
+    - misspell
+    - prealloc
+    - revive
+    - unconvert
+  exclusions:
+    rules:
+      # Test files may use less defensive patterns for readability.
+      - path: _test\.go
+        linters:
+          - errcheck
+          - gocritic
